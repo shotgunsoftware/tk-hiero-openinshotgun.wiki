@@ -6,7 +6,7 @@ open a given track item in Shotgun if there is a Shot for that item.
 </center>
 
 You typically configure this app by adding it to the time line and spreadsheet menus in 
-Hiero by adding the following to the Hiero engine configuration:
+Hiero by adding the following to the Shotgun Engine for Nuke configuration:
 
 ```yaml
     timeline_context_menu:
